@@ -1,0 +1,9 @@
+{
+  "name": "RONIN ZERO",
+  "short_name": "Ronin Zero",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07070f",
+  "theme_color": "#f43f5e"
+}
